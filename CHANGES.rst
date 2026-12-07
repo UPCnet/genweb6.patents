@@ -2,11 +2,10 @@ Changelog
 =========
 
 
-1.14 (unreleased)
+1.14 (2026-12-07)
 -----------------
 
-- Nothing changed yet.
-
+* [FIX] Dependabot: cross-spawn 7.0.6 → 7.1.2 (alertas #72) [Iago López]
 
 1.13 (2026-11-02)
 -----------------
